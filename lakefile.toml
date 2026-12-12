@@ -1,0 +1,16 @@
+name = "ix-trace-lean"
+version = "0.1.0"
+license = "AGPL-3.0-or-later"
+defaultTargets = ["IxTraceLean", "ix-trace-lean"]
+testDriver = "ixTraceLeanTests"
+
+[[lean_lib]]
+name = "IxTraceLean"
+
+[[lean_exe]]
+name = "ix-trace-lean"
+root = "Main"
+
+[[lean_exe]]
+name = "ixTraceLeanTests"
+root = "Test"
